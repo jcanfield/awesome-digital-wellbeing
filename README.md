@@ -80,6 +80,9 @@ Other podcasts:
 - [SproutGuard](https://apps.apple.com/us/app/sproutguard-screen-time-detox/id6768664921) - iPhone screen-time blocker for adults with no account, no server, and on-device blocking.
 - [Ripple](https://ripplefocus.github.io/en/) - Free Android app blocker with a 15-minute cooldown before rules can be loosened, a friend or parent unlock code, and in-app blocking of only YouTube Shorts, Instagram Reels and WeChat Channels while chats keep working. Uses a monotonic clock so changing the system time does not end a block, and can resist uninstall through on-device wireless debugging without root or a PC. Works for adults blocking themselves and for parents setting up a child's phone. No account, all data stays on the device. *(Disclosure: I'm the developer.)*
 - [Sober](https://github.com/rishabhx29/Sober) - Free, MIT-licensed Android screen-time blocker that closes the app when the limit is spent instead of offering "15 more minutes". Per-app limits, a phone-wide daily cap, focus sessions, and blocking of Reels, Shorts and website sections while the rest of the app keeps working. Declares no internet permission, so nothing can leave the device. Sideload only, Android 8+. *(Disclosure: I'm the developer.)*
+- [Feedcut](https://github.com/Yxonyx/feedcut) - Free, open-source Android app that closes Reels, Shorts and TikTok and takes the feed out of Facebook. No internet permission.
+- [B-Simple](https://play.google.com/store/apps/details?id=app.bsimple.android) - Android website blocker built around a wait rather than a lock. You write your reason when you block a site; to lift the block you are shown your own words, wait a period you chose at setup (ten minutes to an hour), then type a short phrase, and the site relocks itself after fifteen minutes. Filters DNS through Android's VpnService, so there is no account, no server and nothing leaves the device. Uninstalling is never obstructed, deliberately. Free; one optional payment adds a curated list, list import and keyword blocking. *(Disclosure: I'm the developer.)*
+- [minulo](https://play.google.com/store/apps/details?id=app.feedminus) - Hides Instagram Reels and YouTube Shorts on Android; everything else in the apps keeps working. The Android version of the iOS entry below. Free with optional Pro. *(Disclosure: I'm the developer.)*
 
 ### iOS 🍎
 
@@ -89,13 +92,20 @@ Other podcasts:
 - [Forest](https://apps.apple.com/app/id866450515) — the iOS build of the Android entry above.
 - [SproutGuard](https://apps.apple.com/app/id6768664921?ct=awesome-dw) — app blocking with streaks, built for adults blocking themselves rather than parents monitoring kids; no account and all data stays on device. *(Disclosure: I'm the developer.)*
 - [minulo](https://apps.apple.com/app/id6809352229) — hides Instagram Reels, YouTube Shorts, TikTok For You and suggested posts across 10 networks while DMs and friends' posts keep working; can send taps on the official app icon to the Reels-free version via Screen Time. Free to hide, optional Pro subscription. *(Disclosure: I'm the developer.)*
+- [Yellow Tomato](https://apps.apple.com/app/id6791726809) — Pomodoro timer that blocks the apps you pick only while a focus session runs, then unblocks them for the break; free, and all data stays on device. *(Disclosure: I'm the developer.)*
+- [NoMo](https://apps.apple.com/app/id6755971896) — blocks selected iPhone apps during a focus timer or one free weekly schedule. Focus sessions can earn coins to build a village. *(Disclosure: I’m the developer.)*
 
 ### Cross-platform / desktop 💻
 
 - [Awayra](https://awayra.pages.dev/) — free, open-source Windows app with offline eye-rest and movement-break reminders. *(Disclosure: I am the developer.)*
 - [Cold Turkey Blocker](https://getcoldturkey.com/) — Windows/macOS site and app blocker with a lock mode that can't be undone early.
 - [LeechBlock NG](https://www.proginosko.com/leechblock/) — free, open-source browser extension for Firefox/Chrome time limits.
+- [Muffle](https://usemuffle.com) - Chrome extension that turns off the X (Twitter) feed but keeps posting and replies, with a daily limit that switches the feed off until midnight. *(Disclosure: I'm the developer.)*
 - [NeckCure](https://neckcure.easyfox.org/) — Windows/macOS webcam posture reminder that dims the screen when you slouch and clears it when you sit up; frames are processed on device and discarded. *(Disclosure: I'm the developer.)*
+- [Onus](https://onus.page/?s=gh-digital-wellbeing) — Chrome/Edge site blocker where time on work sites earns time on sealed ones (25 minutes buys 10), with a 10-minute wait to unseal; free plan. *(Disclosure: I am the developer.)*
+- [Errand for YouTube](https://somestay07.github.io/errand-for-youtube/) 💻 - Free, open-source browser extension that hides YouTube Shorts, the feed and recommendations. YouTube becomes an errand: one video, then out. *(Disclosure: I'm the developer.)*
+- [Redirect](https://heyredirect.com/) — Chrome extension that sends distracting sites to your goals instead of a block page; a break costs a small task first (type a paragraph, write a reason, breathe or wait 60 seconds), and a daily pause limit caps the total. Rules and history stay in the browser, no account. Free for one site, paid plans for more. *(Disclosure: I'm the developer.)*
+- [Out to Sea](https://sea.cwdx.md) — free, open-source Mac and web app with break reminders that prompt you to look into the distance, then offer a minute of slow breathing. *(Disclosure: I am the developer.)*
 
 ## [Articles](#articles) 📝
 
