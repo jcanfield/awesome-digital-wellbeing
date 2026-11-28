@@ -97,6 +97,7 @@ Other podcasts:
 - [Awayra](https://awayra.pages.dev/) — free, open-source Windows app with offline eye-rest and movement-break reminders. *(Disclosure: I am the developer.)*
 - [Cold Turkey Blocker](https://getcoldturkey.com/) — Windows/macOS site and app blocker with a lock mode that can't be undone early.
 - [LeechBlock NG](https://www.proginosko.com/leechblock/) — free, open-source browser extension for Firefox/Chrome time limits.
+- [Muffle](https://usemuffle.com) - Chrome extension that turns off the X (Twitter) feed but keeps posting and replies, with a daily limit that switches the feed off until midnight. *(Disclosure: I'm the developer.)*
 - [NeckCure](https://neckcure.easyfox.org/) — Windows/macOS webcam posture reminder that dims the screen when you slouch and clears it when you sit up; frames are processed on device and discarded. *(Disclosure: I'm the developer.)*
 - [Redirect](https://heyredirect.com/) — Chrome extension that sends distracting sites to your goals instead of a block page; a break costs a small task first (type a paragraph, write a reason, breathe or wait 60 seconds), and a daily pause limit caps the total. Rules and history stay in the browser, no account. Free for one site, paid plans for more. *(Disclosure: I'm the developer.)*
 - [Out to Sea](https://sea.cwdx.md) — free, open-source Mac and web app with break reminders that prompt you to look into the distance, then offer a minute of slow breathing. *(Disclosure: I am the developer.)*
