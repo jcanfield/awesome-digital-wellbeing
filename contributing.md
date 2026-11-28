@@ -6,13 +6,19 @@ project you agree to abide by its terms.
 
 ---
 
-Ensure your pull request adheres to the following guidelines:
-
-- Make sure you take care of this
-- And this as well
-- And don't forget to check this
-
 Thank you for your suggestions!
+
+## Contributors
+
+Thank you to everyone who has contributed through merged pull requests:
+
+- [@jcanfield](https://github.com/jcanfield)
+- [@shantj](https://github.com/shantj)
+- [@saksham10arora-dotcom](https://github.com/saksham10arora-dotcom)
+- [@jackliit](https://github.com/jackliit)
+- [@mtalavi](https://github.com/mtalavi)
+- [@ayumu-kitabayashi](https://github.com/ayumu-kitabayashi)
+- [@tumingke0](https://github.com/tumingke0)
 
 
 ## Updating your PR
