@@ -97,6 +97,7 @@ Other podcasts:
 - [minulo](https://apps.apple.com/app/id6809352229) — hides Instagram Reels, YouTube Shorts, TikTok For You and suggested posts across 10 networks while DMs and friends' posts keep working; can send taps on the official app icon to the Reels-free version via Screen Time. Free to hide, optional Pro subscription. *(Disclosure: I'm the developer.)*
 - [Yellow Tomato](https://apps.apple.com/app/id6791726809) — Pomodoro timer that blocks the apps you pick only while a focus session runs, then unblocks them for the break; free, and all data stays on device. *(Disclosure: I'm the developer.)*
 - [NoMo](https://apps.apple.com/app/id6755971896) — blocks selected iPhone apps during a focus timer or one free weekly schedule. Focus sessions can earn coins to build a village. *(Disclosure: I’m the developer.)*
+- [Oak Block](https://apps.apple.com/app/id6837287134) — blocks the apps and websites you pick on a schedule or during a focus session, built on Apple's Screen Time so your choices stay on the device; Gentle and Firm modes allow a short break after a pause that gets longer each time. Free every day; Pro is a one-time $14.99, not a subscription. *(Disclosure: I'm the developer.)*
 
 ### Cross-platform / desktop 💻
 
