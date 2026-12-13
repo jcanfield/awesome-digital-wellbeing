@@ -104,6 +104,7 @@ Other podcasts:
 - [Cold Turkey Blocker](https://getcoldturkey.com/) — Windows/macOS site and app blocker with a lock mode that can't be undone early.
 - [LeechBlock NG](https://www.proginosko.com/leechblock/) — free, open-source browser extension for Firefox/Chrome time limits.
 - [Muffle](https://usemuffle.com) - Chrome extension that turns off the X (Twitter) feed but keeps posting and replies, with a daily limit that switches the feed off until midnight. *(Disclosure: I'm the developer.)*
+- [MySession](https://mysession.club) — online body doubling sessions: work or study alongside others in timed focus sessions to reduce distraction and procrastination. *(Disclosure: I am the founder.)*
 - [NeckCure](https://neckcure.easyfox.org/) — Windows/macOS webcam posture reminder that dims the screen when you slouch and clears it when you sit up; frames are processed on device and discarded. *(Disclosure: I'm the developer.)*
 - [Poxture App](https://poxture.com) — macOS app (Apple Silicon, macOS 15+). A glow under your menu bar when you slouch or lean in, and how to fix it. *(Disclosure: I'm the developer.)*
 - [Onus](https://onus.page/?s=gh-digital-wellbeing) — Chrome/Edge site blocker where time on work sites earns time on sealed ones (25 minutes buys 10), with a 10-minute wait to unseal; free plan. *(Disclosure: I am the developer.)*
