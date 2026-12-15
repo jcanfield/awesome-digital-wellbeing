@@ -84,6 +84,7 @@ Other podcasts:
 - [Feedcut](https://github.com/Yxonyx/feedcut) - Free, open-source Android app that closes Reels, Shorts and TikTok and takes the feed out of Facebook. No internet permission.
 - [B-Simple](https://play.google.com/store/apps/details?id=app.bsimple.android) - Android website blocker built around a wait rather than a lock. You write your reason when you block a site; to lift the block you are shown your own words, wait a period you chose at setup (ten minutes to an hour), then type a short phrase, and the site relocks itself after fifteen minutes. Filters DNS through Android's VpnService, so there is no account, no server and nothing leaves the device. Uninstalling is never obstructed, deliberately. Free; one optional payment adds a curated list, list import and keyword blocking. *(Disclosure: I'm the developer.)*
 - [minulo](https://play.google.com/store/apps/details?id=app.feedminus) - Hides Instagram Reels and YouTube Shorts on Android; everything else in the apps keeps working. The Android version of the iOS entry below. Free with optional Pro. *(Disclosure: I'm the developer.)*
+- [ReClaim](https://play.google.com/store/apps/details?id=com.reclaim.launcher) - Free minimalist Android launcher that replaces the busy home screen with a calm text list of apps, puts a short pause in front of distracting apps before they open, and blocks apps on a schedule. *(Disclosure: I'm the developer.)*
 
 ### iOS 🍎
 
