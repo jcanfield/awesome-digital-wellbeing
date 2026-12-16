@@ -101,6 +101,7 @@ Other podcasts:
 ### Cross-platform / desktop 💻
 
 - [Awayra](https://awayra.pages.dev/) — free, open-source Windows app with offline eye-rest and movement-break reminders. *(Disclosure: I am the developer.)*
+- [Carbon Survival Guide](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en#joy) — free web app that draws one of eight unplugged activities (cooking, clay, offline writing, group singing) on a card you can save or print. No login required. *(Disclosure: I maintain this project.)*
 - [Cold Turkey Blocker](https://getcoldturkey.com/) — Windows/macOS site and app blocker with a lock mode that can't be undone early.
 - [LeechBlock NG](https://www.proginosko.com/leechblock/) — free, open-source browser extension for Firefox/Chrome time limits.
 - [Muffle](https://usemuffle.com) - Chrome extension that turns off the X (Twitter) feed but keeps posting and replies, with a daily limit that switches the feed off until midnight. *(Disclosure: I'm the developer.)*
