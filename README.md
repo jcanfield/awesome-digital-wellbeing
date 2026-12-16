@@ -108,6 +108,7 @@ Other podcasts:
 - [Poxture App](https://poxture.com) — macOS app (Apple Silicon, macOS 15+). A glow under your menu bar when you slouch or lean in, and how to fix it. *(Disclosure: I'm the developer.)*
 - [Onus](https://onus.page/?s=gh-digital-wellbeing) — Chrome/Edge site blocker where time on work sites earns time on sealed ones (25 minutes buys 10), with a 10-minute wait to unseal; free plan. *(Disclosure: I am the developer.)*
 - [Errand for YouTube](https://somestay07.github.io/errand-for-youtube/) 💻 - Free, open-source browser extension that hides YouTube Shorts, the feed and recommendations. YouTube becomes an errand: one video, then out. *(Disclosure: I'm the developer.)*
+- [Shoo for YouTube](https://somestay07.github.io/errand-for-youtube/shoo/) 💻 - Keep YouTube recommendations while hiding specific channels and filtering titles by keyword. Imports BlockTube lists. Free and open source for Chrome. *(Disclosure: I'm the developer.)*
 - [Redirect](https://heyredirect.com/) — Chrome extension that sends distracting sites to your goals instead of a block page; a break costs a small task first (type a paragraph, write a reason, breathe or wait 60 seconds), and a daily pause limit caps the total. Rules and history stay in the browser, no account. Free for one site, paid plans for more. *(Disclosure: I'm the developer.)*
 - [Out to Sea](https://sea.cwdx.md) — free, open-source Mac and web app with break reminders that prompt you to look into the distance, then offer a minute of slow breathing. *(Disclosure: I am the developer.)*
 
