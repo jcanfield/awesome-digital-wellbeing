@@ -84,6 +84,7 @@ Other podcasts:
 - [Feedcut](https://github.com/Yxonyx/feedcut) - Free, open-source Android app that closes Reels, Shorts and TikTok and takes the feed out of Facebook. No internet permission.
 - [B-Simple](https://play.google.com/store/apps/details?id=app.bsimple.android) - Android website blocker built around a wait rather than a lock. You write your reason when you block a site; to lift the block you are shown your own words, wait a period you chose at setup (ten minutes to an hour), then type a short phrase, and the site relocks itself after fifteen minutes. Filters DNS through Android's VpnService, so there is no account, no server and nothing leaves the device. Uninstalling is never obstructed, deliberately. Free; one optional payment adds a curated list, list import and keyword blocking. *(Disclosure: I'm the developer.)*
 - [minulo](https://play.google.com/store/apps/details?id=app.feedminus) - Hides Instagram Reels and YouTube Shorts on Android; everything else in the apps keeps working. The Android version of the iOS entry below. Free with optional Pro. *(Disclosure: I'm the developer.)*
+- [Focus Sprint](https://play.google.com/store/apps/details?id=com.andrii.focus_sprint) - Focus timer for starting the task you keep putting off: pick one small step, run a short sprint (5 minutes is fine), and the apps you choose are blocked until it ends. No account, works offline, data stays on the device. Free daily use, optional Pro. *(Disclosure: I'm the developer.)*
 
 ### iOS 🍎
 
@@ -97,6 +98,7 @@ Other podcasts:
 - [minulo](https://apps.apple.com/app/id6809352229) — hides Instagram Reels, YouTube Shorts, TikTok For You and suggested posts across 10 networks while DMs and friends' posts keep working; can send taps on the official app icon to the Reels-free version via Screen Time. Free to hide, optional Pro subscription. *(Disclosure: I'm the developer.)*
 - [Yellow Tomato](https://apps.apple.com/app/id6791726809) — Pomodoro timer that blocks the apps you pick only while a focus session runs, then unblocks them for the break; free, and all data stays on device. *(Disclosure: I'm the developer.)*
 - [NoMo](https://apps.apple.com/app/id6755971896) — blocks selected iPhone apps during a focus timer or one free weekly schedule. Focus sessions can earn coins to build a village. *(Disclosure: I’m the developer.)*
+- [Focus Sprint](https://apps.apple.com/app/id6830184503) — short focus sprints for the task you keep putting off; the apps you pick are blocked through Screen Time only while a sprint runs. No account, data stays on device; free daily use, optional Pro. *(Disclosure: I'm the developer.)*
 
 ### Cross-platform / desktop 💻
 
