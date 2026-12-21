@@ -110,6 +110,7 @@ Other podcasts:
 - [Errand for YouTube](https://somestay07.github.io/errand-for-youtube/) 💻 - Free, open-source browser extension that hides YouTube Shorts, the feed and recommendations. YouTube becomes an errand: one video, then out. *(Disclosure: I'm the developer.)*
 - [Redirect](https://heyredirect.com/) — Chrome extension that sends distracting sites to your goals instead of a block page; a break costs a small task first (type a paragraph, write a reason, breathe or wait 60 seconds), and a daily pause limit caps the total. Rules and history stay in the browser, no account. Free for one site, paid plans for more. *(Disclosure: I'm the developer.)*
 - [Out to Sea](https://sea.cwdx.md) — free, open-source Mac and web app with break reminders that prompt you to look into the distance, then offer a minute of slow breathing. *(Disclosure: I am the developer.)*
+- [CalmGadget](https://calmgadget.com/) — free web tool for checking US/EU carrier whitelists (AT&T, Verizon, T-Mobile), WhatsApp, work 2FA, and 2-year OS fees across 51 minimalist phones and physical NFC blockers, plus a screen-time waking-days calculator. *(Disclosure: I'm the developer.)*
 
 ## [Articles](#articles) 📝
 
