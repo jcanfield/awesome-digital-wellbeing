@@ -41,8 +41,13 @@ List of podcasts that discuss your digital well-being
   15. [Megan Rapinoe on Social Media and Mental Health](https://crooked.com/podcast/megan-rapinoe-on-social-media-and-mental-health/)
   16. [AI’s Flirty Upgrade, Facebook’s Zombie Internet, and Why We May Be Doing Mental Health Wrong](https://crooked.com/podcast/ais-flirty-upgrade-facebooks-zombie-internet-and-why-we-may-be-doing-mental-health-wrong/s)
 
-Other podcasts:
+### Additional Podcasts
 
+- [Your Undivided Attention](https://www.humanetech.com/podcast) - Center for Humane Technology podcast on attention economy, humane design, and AI risks
+- [Ask Us Anything 2026](https://centerforhumanetechnology.substack.com/p/ask-us-anything-2026)
+- [The AI Dilemma](https://your-undivided-attention.simplecast.com/episodes/the-ai-dilemma-SHr0xid0)
+- [The Cal Newport Show (Deep Questions)](https://www.iheart.com/podcast/867-the-cal-newport-show-95179213/)
+- [Should I Turn Off the Internet? (Lessons From a Family That Did)](https://podcasts.apple.com/podcast/id1515786216?i=1000775627705)
 - [Log Off Podcast](https://www.logoffmovement.org/podcast)
 - [The Daily by The New York Times](https://www.nytimes.com/column/the-daily)
 - [This American Life](https://www.thisamericanlife.org/)
@@ -139,6 +144,14 @@ Other podcasts:
 - [Digital well-being theory and research](https://journals.sagepub.com/doi/full/10.1177/14614448211056851)
 - [Navigating well-being in the digital era: A scoping review of digital well-being](https://www.sciencedirect.com/science/article/pii/S2666558126000011)
 - [The evolving field of digital mental health: current evidence and implementation issues for smartphone apps, generative artificial intelligence, and virtual reality](https://pmc.ncbi.nlm.nih.gov/articles/PMC12079407/)
+- [So many buttons. So many alerts. Does tech have to be this way?](https://www.bostonglobe.com/2026/12/17/opinion/calm-technology-digital-distraction/)
+- [Everything we learned in 2026 – Techno Sapiens](https://technosapiens.substack.com/p/everything-we-learned-in-2026)
+- [Digital Minimalism 2026 – Razym](https://www.razym.org/articles/digital-minimalism-2026.html)
+- [Digital Minimalism: Navigating the 2026 Attention Economy](https://businesstoday.me/arts-lifestyle/digital-minimalism-navigating-the-2026-attention-economy/)
+- [Attention is all they need: cognitive science and the (techno)political economy of attention in humans and machines](https://link.springer.com/article/10.1007/s00146-025-02400-z)
+- [Excessive screen time is associated with mental health problems in US children and adolescents](https://www.nature.com/articles/s41599-026-06609-1)
+- [Digital behavior and anxiety in the post-pandemic era](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1766808/full)
+- [Stricter School Cell Phone Policies Linked to Broader Student Benefits – RAND](https://www.rand.org/news/press/2026/12/stricter-school-cell-phone-policies-linked-to-broader.html)
 
 ## [Videos](#videos) 📽️
 - [Offline with Jon Favreau](https://www.youtube.com/@OfflinewithJonFavreau)
@@ -148,6 +161,13 @@ Other podcasts:
 ## [Organizations](#orgs)🏢
 
 - [Log Off Movement](https://www.logoffmovement.org/)
+
+## Donate
+
+If you find this list useful, you can support it here:
+
+- [Buy Me a Coffee](https://buymeacoffee.com/creativeboulder)
+- [Patreon](https://patreon.com/creativeboulder)
 
 ## Contribute
 
