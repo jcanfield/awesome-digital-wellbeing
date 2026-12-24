@@ -107,6 +107,7 @@ List of podcasts that discuss your digital well-being
 - [Capy Bible](https://capybible.app/?ref=awesome-digital-wellbeing) — iPhone and Android app that keeps the social apps you pick locked until you read the Bible; reading earns minutes in those apps. Subscription-based. *(Disclosure: I'm the developer.)*
 - [Focus Sprint](https://apps.apple.com/app/id6830184503) — short focus sprints for the task you keep putting off; the apps you pick are blocked through Screen Time only while a sprint runs. No account, data stays on device; free daily use, optional Pro. *(Disclosure: I'm the developer.)*
 - [Oak Block](https://apps.apple.com/app/id6837287134) — blocks the apps and websites you pick on a schedule or during a focus session, built on Apple's Screen Time so your choices stay on the device; Gentle and Firm modes allow a short break after a pause that gets longer each time. Free every day; Pro is a one-time $14.99, not a subscription. *(Disclosure: I'm the developer.)*
+- [PurposeGate](https://apps.apple.com/app/id6835617173?ct=awesomedw) — puts a short pause and a question ("what did you mean to do?") in front of the apps you pick, during the hours you choose. You can unlock an app for a few minutes, and each unlock makes the next pause a little longer. No account needed to block apps; free plan, with an optional Pro subscription. *(Disclosure: I'm the developer.)*
 
 ### Cross-platform / desktop 💻
 
