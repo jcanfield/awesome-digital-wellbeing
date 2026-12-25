@@ -132,6 +132,7 @@ List of podcasts that discuss your digital well-being
 - [BaitBuster](https://BaitBuster.app/?s=gh-wellbeing) — Chrome/Firefox extension that answers the question in a YouTube video's clickbait title in one or two sentences, so you get the answer and close the tab instead of watching twenty minutes to find it. Answers already made are shared and free; new ones need a one-year pass (never renews) or your own OpenRouter key. *(Disclosure: I'm the developer.)*
 - [Hup](https://yorben.me/hup/) — free, open-source Mac and Windows app for studying: after ten seconds on TikTok, Instagram or YouTube Shorts, a little guy climbs onto your browser, counts down and closes the tab. Normal YouTube videos are left alone. *(Disclosure: I'm the developer.)*
 - [FocusBlock](https://microsoftedge.microsoft.com/addons/detail/kdpeddhiegpfadpjiaieoaeiloebgdhp) — Microsoft Edge extension that blocks distracting sites by domain or keyword and redirects visits to a local block page; fully local, no account and no uploads. Free for up to 20 blocking rules, with a one-time Pro upgrade for unlimited rules, schedules and a password lock. *(Disclosure: I am the developer.)*
+- [The HN Paper](https://langosta.online/hn/): free web page with the most talked about Hacker News stories of the last day on one list that ends, instead of a front page that never does. No account. *(Disclosure: I'm the developer.)*
 
 ## [Articles](#articles) 📝
 
