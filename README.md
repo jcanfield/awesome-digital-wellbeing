@@ -132,6 +132,7 @@ List of podcasts that discuss your digital well-being
 - [BaitBuster](https://BaitBuster.app/?s=gh-wellbeing) — Chrome/Firefox extension that answers the question in a YouTube video's clickbait title in one or two sentences, so you get the answer and close the tab instead of watching twenty minutes to find it. Answers already made are shared and free; new ones need a one-year pass (never renews) or your own OpenRouter key. *(Disclosure: I'm the developer.)*
 - [Hup](https://yorben.me/hup/) — free, open-source Mac and Windows app for studying: after ten seconds on TikTok, Instagram or YouTube Shorts, a little guy climbs onto your browser, counts down and closes the tab. Normal YouTube videos are left alone. *(Disclosure: I'm the developer.)*
 - [FocusBlock](https://microsoftedge.microsoft.com/addons/detail/kdpeddhiegpfadpjiaieoaeiloebgdhp) — Microsoft Edge extension that blocks distracting sites by domain or keyword and redirects visits to a local block page; fully local, no account and no uploads. Free for up to 20 blocking rules, with a one-time Pro upgrade for unlimited rules, schedules and a password lock. *(Disclosure: I am the developer.)*
+- [Clean Feed](https://ami3466.github.io/browser-extensions/clean-feed/) — Chrome extension that turns X, LinkedIn, Facebook and Instagram black and white and hides images and video, so only the text is left. You approve each site separately. Free for 1 day, then $9 one-time. *(Disclosure: I'm the developer.)*
 
 ## [Articles](#articles) 📝
 
