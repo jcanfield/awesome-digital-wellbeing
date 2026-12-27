@@ -91,6 +91,7 @@ List of podcasts that discuss your digital well-being
 - [minulo](https://play.google.com/store/apps/details?id=app.feedminus) - Hides Instagram Reels, YouTube Shorts and suggested posts on 10 networks, including TikTok and X, while messages and regular videos keep working. The Android version of the iOS entry below. You can hide the feeds for free, and Pro is optional. *(Disclosure: I'm the developer.)*
 - [Focus Sprint](https://play.google.com/store/apps/details?id=com.andrii.focus_sprint) - Focus timer for starting the task you keep putting off: pick one small step, run a short sprint (5 minutes is fine), and the apps you choose are blocked until it ends. No account, works offline, data stays on the device. Free daily use, optional Pro. *(Disclosure: I'm the developer.)*
 - [ReClaim](https://play.google.com/store/apps/details?id=com.reclaim.launcher) - Free minimalist Android launcher that replaces the busy home screen with a calm text list of apps, puts a short pause in front of distracting apps before they open, and blocks apps on a schedule. *(Disclosure: I'm the developer.)*
+- [Recall: Minimal Launcher](https://play.google.com/store/apps/details?id=dev.recall.launcher) - Free, ad-free Android launcher. Pin everyday tools like Maps and Camera, leave social apps off the home screen and find them by name or by sliding along the alphabet. *(Disclosure: I work on Recall.)*
 
 ### iOS 🍎
 
