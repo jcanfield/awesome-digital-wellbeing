@@ -77,6 +77,8 @@ List of podcasts that discuss your digital well-being
 
 ### Android 🤖
 
+- [LibreShorts](https://github.com/harvatechs/LibreShorts) - Open-source, portrait-only YouTube Shorts viewer for Android with built-in Usage Timer, Parental Mode, Following-Only auto-feed, and zero tracking (GPL-3.0).
+
 - [Google Digital Wellbeing](https://play.google.com/store/apps/details?id=com.google.android.apps.wellbeing&hl=en_US&gl=US) 📱
 - [Scroll Brake](https://novasynapse.com/products/scroll-brake/) - Mindful app and website blocker for iOS and Chrome that stops doomscrolling with a cognitive pause 📱
 - [ActionDash](https://play.google.com/store/apps/details?id=com.actiondash.playstore&hl=en_US&gl=US)
